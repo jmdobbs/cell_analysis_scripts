@@ -15,8 +15,6 @@ from scipy.spatial.transform import Rotation as R
 
 
 
-output_file='20241127_hist.txt'
-
 # Read relion 3 star file
 df = starfile.read('subtomo_5apx_b100.star')
 
@@ -216,4 +214,5 @@ df = pd.DataFrame(micrograph_data).T.fillna(0).astype(int)
 df.index.name = 'Tomogram'
 
 # Write the DataFrame to a CSV file
-df.to_csv('oldversion_chain_lengths.csv')
+df.to_csv('polysome_chain_lengths.csv')
+
